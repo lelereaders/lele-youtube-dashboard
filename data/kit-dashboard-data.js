@@ -1,9 +1,9 @@
 window.LELE_KIT_DASHBOARD = {
-  "generatedAt": "2026-11-30 10:57",
+  "generatedAt": "2026-12-07 10:55",
   "source": "Kit API v4",
   "dashboard": {
     "metrics": {
-      "Active subscribers": 2894,
+      "Active subscribers": 2895,
       "Subscribers fetched": 500,
       "Tags": 100,
       "Forms": 21,
@@ -12,6 +12,156 @@ window.LELE_KIT_DASHBOARD = {
     }
   },
   "subscribers": [
+    {
+      "id": 4426365851,
+      "firstName": null,
+      "state": "active",
+      "created": "2026-12-07"
+    },
+    {
+      "id": 4426257022,
+      "firstName": null,
+      "state": "active",
+      "created": "2026-12-07"
+    },
+    {
+      "id": 4426009904,
+      "firstName": null,
+      "state": "active",
+      "created": "2026-12-07"
+    },
+    {
+      "id": 4425869296,
+      "firstName": null,
+      "state": "active",
+      "created": "2026-12-06"
+    },
+    {
+      "id": 4424898660,
+      "firstName": null,
+      "state": "active",
+      "created": "2026-12-06"
+    },
+    {
+      "id": 4422664449,
+      "firstName": null,
+      "state": "active",
+      "created": "2026-12-04"
+    },
+    {
+      "id": 4422152290,
+      "firstName": "Wong",
+      "state": "active",
+      "created": "2026-12-04"
+    },
+    {
+      "id": 4422099059,
+      "firstName": "Betty",
+      "state": "active",
+      "created": "2026-12-04"
+    },
+    {
+      "id": 4421933916,
+      "firstName": "星宇",
+      "state": "active",
+      "created": "2026-12-04"
+    },
+    {
+      "id": 4421461386,
+      "firstName": "Natasha",
+      "state": "active",
+      "created": "2026-12-03"
+    },
+    {
+      "id": 4420463041,
+      "firstName": "Yang",
+      "state": "active",
+      "created": "2026-12-03"
+    },
+    {
+      "id": 4419655670,
+      "firstName": "Beth",
+      "state": "active",
+      "created": "2026-12-02"
+    },
+    {
+      "id": 4419169218,
+      "firstName": "Enway Melo",
+      "state": "active",
+      "created": "2026-12-02"
+    },
+    {
+      "id": 4418572397,
+      "firstName": "Genevieve",
+      "state": "active",
+      "created": "2026-12-02"
+    },
+    {
+      "id": 4418459580,
+      "firstName": "M",
+      "state": "active",
+      "created": "2026-12-02"
+    },
+    {
+      "id": 4418319395,
+      "firstName": null,
+      "state": "active",
+      "created": "2026-12-02"
+    },
+    {
+      "id": 4417585495,
+      "firstName": "Lucy",
+      "state": "active",
+      "created": "2026-12-02"
+    },
+    {
+      "id": 4417531646,
+      "firstName": "明珠",
+      "state": "active",
+      "created": "2026-12-02"
+    },
+    {
+      "id": 4415923272,
+      "firstName": "Van",
+      "state": "active",
+      "created": "2026-12-01"
+    },
+    {
+      "id": 4415842005,
+      "firstName": null,
+      "state": "active",
+      "created": "2026-12-01"
+    },
+    {
+      "id": 4414707270,
+      "firstName": "Jennifer",
+      "state": "active",
+      "created": "2026-11-30"
+    },
+    {
+      "id": 4414231024,
+      "firstName": "Amy Chen",
+      "state": "active",
+      "created": "2026-11-30"
+    },
+    {
+      "id": 4413963201,
+      "firstName": "Constance",
+      "state": "active",
+      "created": "2026-11-30"
+    },
+    {
+      "id": 4413833615,
+      "firstName": null,
+      "state": "active",
+      "created": "2026-11-30"
+    },
+    {
+      "id": 4413710536,
+      "firstName": "Nancy",
+      "state": "active",
+      "created": "2026-11-30"
+    },
     {
       "id": 4413520682,
       "firstName": null,
@@ -57,12 +207,6 @@ window.LELE_KIT_DASHBOARD = {
     {
       "id": 4409344291,
       "firstName": "Courtney",
-      "state": "active",
-      "created": "2026-11-27"
-    },
-    {
-      "id": 4409027228,
-      "firstName": "Chia-Pei",
       "state": "active",
       "created": "2026-11-27"
     },
@@ -153,12 +297,6 @@ window.LELE_KIT_DASHBOARD = {
     {
       "id": 4381601240,
       "firstName": "Ami",
-      "state": "active",
-      "created": "2026-11-10"
-    },
-    {
-      "id": 4381579743,
-      "firstName": "Abbie",
       "state": "active",
       "created": "2026-11-10"
     },
@@ -260,12 +398,6 @@ window.LELE_KIT_DASHBOARD = {
     },
     {
       "id": 4359671002,
-      "firstName": null,
-      "state": "active",
-      "created": "2026-10-27"
-    },
-    {
-      "id": 4359190607,
       "firstName": null,
       "state": "active",
       "created": "2026-10-27"
@@ -427,12 +559,6 @@ window.LELE_KIT_DASHBOARD = {
       "created": "2026-10-22"
     },
     {
-      "id": 4347012883,
-      "firstName": "Alexa",
-      "state": "active",
-      "created": "2026-10-19"
-    },
-    {
       "id": 4346901881,
       "firstName": "Caprice",
       "state": "active",
@@ -485,132 +611,6 @@ window.LELE_KIT_DASHBOARD = {
       "firstName": "Eunice",
       "state": "active",
       "created": "2026-10-16"
-    },
-    {
-      "id": 4342878997,
-      "firstName": "Alice",
-      "state": "active",
-      "created": "2026-10-16"
-    },
-    {
-      "id": 4342566543,
-      "firstName": "Natalie",
-      "state": "active",
-      "created": "2026-10-16"
-    },
-    {
-      "id": 4342513061,
-      "firstName": "Yiju chen",
-      "state": "active",
-      "created": "2026-10-15"
-    },
-    {
-      "id": 4342434849,
-      "firstName": "Sylvia",
-      "state": "active",
-      "created": "2026-10-15"
-    },
-    {
-      "id": 4342422615,
-      "firstName": "CHUO",
-      "state": "active",
-      "created": "2026-10-15"
-    },
-    {
-      "id": 4342337842,
-      "firstName": "Clare",
-      "state": "active",
-      "created": "2026-10-15"
-    },
-    {
-      "id": 4342266748,
-      "firstName": "Yuling",
-      "state": "active",
-      "created": "2026-10-15"
-    },
-    {
-      "id": 4341852754,
-      "firstName": "Chiao",
-      "state": "active",
-      "created": "2026-10-15"
-    },
-    {
-      "id": 4341823311,
-      "firstName": "Sandy",
-      "state": "active",
-      "created": "2026-10-15"
-    },
-    {
-      "id": 4341472587,
-      "firstName": "Helena",
-      "state": "active",
-      "created": "2026-10-15"
-    },
-    {
-      "id": 4341160350,
-      "firstName": "Ruby Wang",
-      "state": "active",
-      "created": "2026-10-15"
-    },
-    {
-      "id": 4340892472,
-      "firstName": "Jing",
-      "state": "active",
-      "created": "2026-10-14"
-    },
-    {
-      "id": 4340824200,
-      "firstName": "Abby",
-      "state": "active",
-      "created": "2026-10-14"
-    },
-    {
-      "id": 4340771740,
-      "firstName": "Anna Lin",
-      "state": "active",
-      "created": "2026-10-14"
-    },
-    {
-      "id": 4340537808,
-      "firstName": "Riley",
-      "state": "active",
-      "created": "2026-10-14"
-    },
-    {
-      "id": 4338512674,
-      "firstName": "Sofia villarreal",
-      "state": "active",
-      "created": "2026-10-13"
-    },
-    {
-      "id": 4336194532,
-      "firstName": "Saaza",
-      "state": "active",
-      "created": "2026-10-12"
-    },
-    {
-      "id": 4333177706,
-      "firstName": "Ling",
-      "state": "active",
-      "created": "2026-10-09"
-    },
-    {
-      "id": 4332032138,
-      "firstName": "Amanda",
-      "state": "active",
-      "created": "2026-10-08"
-    },
-    {
-      "id": 4332013285,
-      "firstName": "Amber",
-      "state": "active",
-      "created": "2026-10-08"
-    },
-    {
-      "id": 4331518428,
-      "firstName": "Joyce",
-      "state": "active",
-      "created": "2026-10-08"
     }
   ],
   "forms": [
@@ -630,7 +630,7 @@ window.LELE_KIT_DASHBOARD = {
       "detail": "Created 2026-11-19",
       "url": "https://lelec.kit.com/9429083af1",
       "archived": false,
-      "count": 4
+      "count": 41
     },
     {
       "id": 10172947,
@@ -666,7 +666,7 @@ window.LELE_KIT_DASHBOARD = {
       "detail": "Created 2026-10-21",
       "url": "https://lelec.kit.com/edeee5c4a0",
       "archived": false,
-      "count": 19
+      "count": 24
     },
     {
       "id": 9227966,
@@ -702,7 +702,7 @@ window.LELE_KIT_DASHBOARD = {
       "detail": "Created 2026-03-19",
       "url": "https://mail.lelechinese.com/experience1",
       "archived": false,
-      "count": 106
+      "count": 105
     },
     {
       "id": 9106784,
@@ -792,7 +792,7 @@ window.LELE_KIT_DASHBOARD = {
       "detail": "Created 2024-08-29",
       "url": "https://lelec.kit.com/bb3f49761b",
       "archived": false,
-      "count": 317
+      "count": 321
     },
     {
       "id": 6345762,
@@ -821,7 +821,7 @@ window.LELE_KIT_DASHBOARD = {
       "id": 26318129,
       "name": "christmasgift",
       "detail": "Created 2026-11-23",
-      "count": 10
+      "count": 21
     },
     {
       "id": 26253075,
@@ -851,13 +851,13 @@ window.LELE_KIT_DASHBOARD = {
       "id": 25082449,
       "name": "ig_try_giften",
       "detail": "Created 2026-10-27",
-      "count": 7
+      "count": 11
     },
     {
       "id": 25041814,
       "name": "halloweengift",
       "detail": "Created 2026-10-26",
-      "count": 21
+      "count": 20
     },
     {
       "id": 23973550,
@@ -953,7 +953,7 @@ window.LELE_KIT_DASHBOARD = {
       "id": 19246943,
       "name": "shopify-not purchased",
       "detail": "Created 2026-04-30",
-      "count": 1082
+      "count": 1074
     },
     {
       "id": 19239965,
@@ -995,7 +995,7 @@ window.LELE_KIT_DASHBOARD = {
       "id": 19239959,
       "name": "newsletter",
       "detail": "Created 2026-04-29",
-      "count": 91
+      "count": 90
     },
     {
       "id": 19239958,
@@ -1007,7 +1007,7 @@ window.LELE_KIT_DASHBOARD = {
       "id": 19239957,
       "name": "pf_award_source: popup",
       "detail": "Created 2026-04-29",
-      "count": 452
+      "count": 451
     },
     {
       "id": 19239956,
@@ -1019,7 +1019,7 @@ window.LELE_KIT_DASHBOARD = {
       "id": 19239955,
       "name": "lelewonderland-enrolled",
       "detail": "Created 2026-04-29",
-      "count": 1098
+      "count": 1090
     },
     {
       "id": 19239949,
@@ -1073,7 +1073,7 @@ window.LELE_KIT_DASHBOARD = {
       "id": 19239941,
       "name": "kit subscriber_20250919",
       "detail": "Created 2026-04-29",
-      "count": 965
+      "count": 960
     },
     {
       "id": 19239940,
@@ -1133,7 +1133,7 @@ window.LELE_KIT_DASHBOARD = {
       "id": 19239926,
       "name": "shopify-buyer-historical",
       "detail": "Created 2026-04-29",
-      "count": 1097
+      "count": 1089
     },
     {
       "id": 19239920,
@@ -1169,7 +1169,7 @@ window.LELE_KIT_DASHBOARD = {
       "id": 19239915,
       "name": "prospect",
       "detail": "Created 2026-04-29",
-      "count": 91
+      "count": 90
     },
     {
       "id": 19239914,
@@ -1181,7 +1181,7 @@ window.LELE_KIT_DASHBOARD = {
       "id": 19239913,
       "name": "pf_campaign: my first campaign",
       "detail": "Created 2026-04-29",
-      "count": 209
+      "count": 208
     },
     {
       "id": 19239912,
@@ -1193,13 +1193,13 @@ window.LELE_KIT_DASHBOARD = {
       "id": 19239911,
       "name": "lelefindbook-joined",
       "detail": "Created 2026-04-29",
-      "count": 1088
+      "count": 1080
     },
     {
       "id": 19239908,
       "name": "shopify-buyer",
       "detail": "Created 2026-04-29",
-      "count": 1099
+      "count": 1091
     },
     {
       "id": 19059772,
@@ -1271,7 +1271,7 @@ window.LELE_KIT_DASHBOARD = {
       "id": 16165404,
       "name": "Shopify: no marketing",
       "detail": "Created 2026-02-18",
-      "count": 806
+      "count": 799
     },
     {
       "id": 16164349,
@@ -1325,19 +1325,19 @@ window.LELE_KIT_DASHBOARD = {
       "id": 12425971,
       "name": "FA012_202512B",
       "detail": "Created 2025-11-10",
-      "count": 1344
+      "count": 1336
     },
     {
       "id": 12425968,
       "name": "FA012_202512A",
       "detail": "Created 2025-11-10",
-      "count": 940
+      "count": 936
     },
     {
       "id": 11930784,
       "name": "SA006_202511B",
       "detail": "Created 2025-10-24",
-      "count": 1341
+      "count": 1333
     },
     {
       "id": 11109067,
@@ -1379,31 +1379,31 @@ window.LELE_KIT_DASHBOARD = {
       "id": 11011072,
       "name": "SA006_202511A_1again",
       "detail": "Created 2025-09-24",
-      "count": 0
+      "count": 1
     },
     {
       "id": 11011026,
       "name": "SA006_202511A",
       "detail": "Created 2025-09-24",
-      "count": 0
+      "count": 957
     },
     {
       "id": 8533114,
       "name": "Le Le Pen Pal Project 202507",
       "detail": "Created 2025-06-28",
-      "count": 0
+      "count": 20
     },
     {
       "id": 8141945,
       "name": "lelechinesetw Instagram_read",
       "detail": "Created 2025-06-05",
-      "count": 0
+      "count": 31
     },
     {
       "id": 7800539,
       "name": "placed > 1 order",
       "detail": "Created 2025-05-06",
-      "count": 0
+      "count": 1021
     }
   ],
   "sequences": [
@@ -1426,84 +1426,84 @@ window.LELE_KIT_DASHBOARD = {
       "name": "KS001_GIFT_Christmas",
       "status": "active",
       "detail": "Send hour 20 · Asia/Taipei",
-      "count": 0
+      "count": 40
     },
     {
       "id": 2942403,
       "name": "KS003EN_EXPERIENCE",
       "status": "active",
       "detail": "Send hour 20 · Asia/Taipei",
-      "count": 0
+      "count": 51
     },
     {
       "id": 2928960,
       "name": "萬聖節共讀挑戰(會員)",
       "status": "active",
       "detail": "Send hour 8 · Asia/Taipei",
-      "count": 0
+      "count": 1019
     },
     {
       "id": 2905504,
       "name": "KS001_GIFT_midautumn",
       "status": "active",
       "detail": "Send hour 20 · Asia/Taipei",
-      "count": 0
+      "count": 4
     },
     {
       "id": 2896639,
       "name": "中秋節共讀活動 (會員)",
       "status": "active",
       "detail": "Send hour 8 · Asia/Taipei",
-      "count": 0
+      "count": 1017
     },
     {
       "id": 2854204,
       "name": "顏色主題式學習(會員)",
       "status": "active",
       "detail": "Send hour 8 · Asia/Taipei",
-      "count": 0
+      "count": 1019
     },
     {
       "id": 2796773,
       "name": "父親節共讀活動（會員）",
       "status": "active",
       "detail": "Send hour 8 · Asia/Taipei",
-      "count": 0
+      "count": 1091
     },
     {
       "id": 2778319,
       "name": "端午節共讀活動 (會員)",
       "status": "active",
       "detail": "Send hour 8 · Asia/Taipei",
-      "count": 0
+      "count": 1091
     },
     {
       "id": 2691573,
       "name": "KS003_EXPERIENCE",
       "status": "active",
       "detail": "Send hour 20 · Asia/Taipei",
-      "count": 0
+      "count": 105
     },
     {
       "id": 2656402,
       "name": "SQ001_B-1 中文-未購書 2026 (before challenge)",
       "status": "active",
       "detail": "Send hour 6 · Asia/Taipei",
-      "count": 0
+      "count": 247
     },
     {
       "id": 2656387,
       "name": "SQ002_A 中文已購書(before challenge)",
       "status": "active",
       "detail": "Send hour 20 · Asia/Taipei",
-      "count": 0
+      "count": 155
     },
     {
       "id": 2655651,
       "name": "KS007_SEVEN_LAUNCH海外爸媽必修：7 天中文環境養成課",
       "status": "active",
       "detail": "Send hour 20 · Asia/Taipei",
-      "count": 0
+      "count": 9
     },
     {
       "id": 2654112,
@@ -1517,140 +1517,140 @@ window.LELE_KIT_DASHBOARD = {
       "name": "KS006_SALE_2026LNY",
       "status": "active",
       "detail": "Send hour 20 · Asia/Taipei",
-      "count": 0
+      "count": 32
     },
     {
       "id": 2610897,
       "name": "B2 (未購書) - FA002_和樂樂一起迎馬年_7+15天共讀挑戰_202502",
       "status": "inactive",
       "detail": "Send hour 1 · Asia/Taipei",
-      "count": 0
+      "count": 1424
     },
     {
       "id": 2609625,
       "name": "B1 (未購書) - FA002_和樂樂一起迎馬年_7+15天共讀挑戰_202602",
       "status": "inactive",
       "detail": "Send hour 1 · Asia/Taipei",
-      "count": 0
+      "count": 1296
     },
     {
       "id": 2594345,
       "name": "A2 (已購書) - FA002_與樂樂一起迎馬年_7+15天共讀挑戰_202602",
       "status": "inactive",
       "detail": "Send hour 1 · Asia/Taipei",
-      "count": 0
+      "count": 883
     },
     {
       "id": 2594020,
       "name": "A1 (已購書) - FA002_與樂樂一起迎馬年_7+15天共讀挑戰_202602",
       "status": "inactive",
       "detail": "Send hour 1 · Asia/Taipei",
-      "count": 0
+      "count": 880
     },
     {
       "id": 2589909,
       "name": "B2 (未購書) - FA001_十二生肖_12天共讀挑戰_202601",
       "status": "inactive",
       "detail": "Send hour 1 · Asia/Taipei",
-      "count": 0
+      "count": 1282
     },
     {
       "id": 2585261,
       "name": "A2 (已購書) - FA001_十二生肖_12天共讀挑戰_202601",
       "status": "inactive",
       "detail": "Send hour 1 · Asia/Taipei",
-      "count": 0
+      "count": 905
     },
     {
       "id": 2579183,
       "name": "B1 (未購書) - FA001_十二生肖_12天共讀挑戰_202601",
       "status": "inactive",
       "detail": "Send hour 1 · Asia/Taipei",
-      "count": 0
+      "count": 1280
     },
     {
       "id": 2579179,
       "name": "A1 (已購書) - FA001_十二生肖_12天共讀挑戰_202601",
       "status": "inactive",
       "detail": "Send hour 1 · Asia/Taipei",
-      "count": 0
+      "count": 906
     },
     {
       "id": 2563845,
       "name": "B2 (未購書) - FA012_聖誕節倒數_24天共讀挑戰_202512",
       "status": "inactive",
       "detail": "Send hour 1 · Asia/Taipei",
-      "count": 0
+      "count": 1274
     },
     {
       "id": 2563698,
       "name": "B1 (未購書) - FA012_聖誕節倒數_24天共讀挑戰_202512",
       "status": "inactive",
       "detail": "Send hour 1 · Asia/Taipei",
-      "count": 0
+      "count": 1274
     },
     {
       "id": 2551134,
       "name": "A2 (已購書) - FA012_聖誕節倒數_24天共讀挑戰_202512",
       "status": "inactive",
       "detail": "Send hour 1 · Asia/Taipei",
-      "count": 0
+      "count": 936
     },
     {
       "id": 2549461,
       "name": "A1 (已購書) - FA012_聖誕節倒數_24天共讀挑戰_202512",
       "status": "inactive",
       "detail": "Send hour 1 · Asia/Taipei",
-      "count": 0
+      "count": 936
     },
     {
       "id": 2532137,
       "name": "B2 (未購書) - SA006_四季主題_10天共讀挑戰_202511",
       "status": "inactive",
       "detail": "Send hour 1 · Asia/Taipei",
-      "count": 0
+      "count": 1332
     },
     {
       "id": 2532086,
       "name": "B1 (未購書) - SA006_四季主題_10天共讀挑戰_202511",
       "status": "inactive",
       "detail": "Send hour 1 · Asia/Taipei",
-      "count": 0
+      "count": 1333
     },
     {
       "id": 2527481,
       "name": "A2 (已購書) - SA006_四季主題_10天共讀挑戰_202511",
       "status": "inactive",
       "detail": "Send hour 1 · Asia/Taipei",
-      "count": 0
+      "count": 953
     },
     {
       "id": 2521824,
       "name": "A1 (已購書) - SA006_四季主題_10天共讀挑戰_202511",
       "status": "inactive",
       "detail": "Send hour 1 · Asia/Taipei",
-      "count": 0
+      "count": 956
     },
     {
       "id": 2505315,
       "name": "KS001_GIFT_lnygift",
       "status": "active",
       "detail": "Send hour 20 · Asia/Taipei",
-      "count": 0
+      "count": 144
     },
     {
       "id": 2505242,
       "name": "KS002_READ_閱讀起步包",
       "status": "active",
       "detail": "Send hour 20 · Asia/Taipei",
-      "count": 0
+      "count": 21
     },
     {
       "id": 2505241,
       "name": "KS004_Progress 注音卡關(原stuck)",
       "status": "active",
       "detail": "Send hour 20 · Asia/Taipei",
-      "count": 0
+      "count": 1
     },
     {
       "id": 2505240,
@@ -1671,42 +1671,42 @@ window.LELE_KIT_DASHBOARD = {
       "name": "KS009_CANTONESE",
       "status": "active",
       "detail": "Send hour 20 · Asia/Taipei",
-      "count": 0
+      "count": 58
     },
     {
       "id": 2502869,
       "name": "FA010_萬聖節_10天共讀挑戰_202510_B2(未購書)",
       "status": "inactive",
       "detail": "Send hour 20 · Asia/Taipei",
-      "count": 0
+      "count": 1328
     },
     {
       "id": 2502860,
       "name": "FA010_萬聖節_10天共讀挑戰_202510_B1(未購書)",
       "status": "inactive",
       "detail": "Send hour 20 · Asia/Taipei",
-      "count": 0
+      "count": 1310
     },
     {
       "id": 2501711,
       "name": "FA010_萬聖節_10天共讀挑戰_202510_A1 (已購書)",
       "status": "inactive",
       "detail": "Send hour 20 · Asia/Taipei",
-      "count": 0
+      "count": 974
     },
     {
       "id": 2495495,
       "name": "FA010_萬聖節_10天共讀挑戰_202510_A2(已購書)",
       "status": "inactive",
       "detail": "Send hour 20 · Asia/Taipei",
-      "count": 0
+      "count": 968
     },
     {
       "id": 2394224,
       "name": "SQ001_B-1 中文-未購書 2026(after challenge)",
       "status": "active",
       "detail": "Send hour 6 · Asia/Taipei",
-      "count": 0
+      "count": 1134
     },
     {
       "id": 2323077,
@@ -1727,14 +1727,14 @@ window.LELE_KIT_DASHBOARD = {
       "name": "MK001_LD099_SUBSCRIBE FREE PRINTABLES",
       "status": "inactive",
       "detail": "Send hour 20 · Asia/Taipei",
-      "count": 0
+      "count": 15
     },
     {
       "id": 2212761,
       "name": "S01_2025 端午SALE",
       "status": "inactive",
       "detail": "Send hour 20 · Asia/Taipei",
-      "count": 0
+      "count": 39
     },
     {
       "id": 2207426,
@@ -1748,52 +1748,220 @@ window.LELE_KIT_DASHBOARD = {
       "name": "SQ004_英文 已購書",
       "status": "active",
       "detail": "Send hour 20 · Asia/Taipei",
-      "count": 0
+      "count": 3
     },
     {
       "id": 2161924,
       "name": "SQ003_英文 未購書",
       "status": "active",
       "detail": "Send hour 20 · Asia/Taipei",
-      "count": 0
+      "count": 114
     },
     {
       "id": 2110747,
       "name": "XXX Abandoned checkouts",
       "status": "inactive",
       "detail": "Send hour 20 · Asia/Taipei",
-      "count": 0
+      "count": 2
     },
     {
       "id": 2101009,
       "name": "SQ002_A 中文已購書(after challenge)",
       "status": "active",
       "detail": "Send hour 20 · Asia/Taipei",
-      "count": 0
+      "count": 1162
     },
     {
       "id": 2091460,
       "name": "001A 中文-未購書 2024",
       "status": "inactive",
       "detail": "Send hour 20 · Asia/Taipei",
-      "count": 0
+      "count": 2107
     }
   ],
   "broadcasts": [
     {
-      "id": 27349189,
-      "subject": "“When I grow up, I can run Le Le.”",
-      "name": "“When I grow up, I can run Le Le.”",
-      "status": "draft",
-      "detail": "Created 2026-11-29",
+      "id": 27475203,
+      "subject": "It's Day 5. Have you started your Christmas activities?",
+      "name": "It's Day 5. Have you started your Christmas activities?",
+      "status": "scheduled",
+      "detail": "Send at 2026-12-05",
       "url": null
     },
     {
-      "id": 27317203,
-      "subject": "A little Advent magic, one window at a time ✨",
-      "name": "A little Advent magic, one window at a time ✨",
+      "id": 27395233,
+      "subject": "Santa says, and thank you",
+      "name": "Santa says, and thank you",
       "status": "draft",
-      "detail": "Created 2026-11-27",
+      "detail": "Created 2026-12-01",
+      "url": null
+    },
+    {
+      "id": 27395232,
+      "subject": "Four hats, four different ideas",
+      "name": "Four hats, four different ideas",
+      "status": "draft",
+      "detail": "Created 2026-12-01",
+      "url": null
+    },
+    {
+      "id": 27395231,
+      "subject": "Count the Christmas treats",
+      "name": "Count the Christmas treats",
+      "status": "draft",
+      "detail": "Created 2026-12-01",
+      "url": null
+    },
+    {
+      "id": 27395230,
+      "subject": "What colour is your favourite juice?",
+      "name": "What colour is your favourite juice?",
+      "status": "draft",
+      "detail": "Created 2026-12-01",
+      "url": null
+    },
+    {
+      "id": 27395229,
+      "subject": "How many lights can you find at home?",
+      "name": "How many lights can you find at home?",
+      "status": "draft",
+      "detail": "Created 2026-12-01",
+      "url": null
+    },
+    {
+      "id": 27395228,
+      "subject": "Help the gingerbread person find the house",
+      "name": "Help the gingerbread person find the house",
+      "status": "draft",
+      "detail": "Created 2026-12-01",
+      "url": null
+    },
+    {
+      "id": 27395226,
+      "subject": "What will your family do together?",
+      "name": "What will your family do together?",
+      "status": "draft",
+      "detail": "Created 2026-12-01",
+      "url": null
+    },
+    {
+      "id": 27395225,
+      "subject": "Who does this smile belong to?",
+      "name": "Who does this smile belong to?",
+      "status": "draft",
+      "detail": "Created 2026-12-01",
+      "url": null
+    },
+    {
+      "id": 27395224,
+      "subject": "Count the bells, one colour at a time",
+      "name": "Count the bells, one colour at a time",
+      "status": "draft",
+      "detail": "Created 2026-12-01",
+      "url": null
+    },
+    {
+      "id": 27395222,
+      "subject": "A stocking in your child's colours",
+      "name": "A stocking in your child's colours",
+      "status": "draft",
+      "detail": "Created 2026-12-01",
+      "url": null
+    },
+    {
+      "id": 27395220,
+      "subject": "Cake talk, without baking",
+      "name": "Cake talk, without baking",
+      "status": "draft",
+      "detail": "Created 2026-12-01",
+      "url": null
+    },
+    {
+      "id": 27395218,
+      "subject": "A butterfly or a bow?",
+      "name": "A butterfly or a bow?",
+      "status": "draft",
+      "detail": "Created 2026-12-01",
+      "url": null
+    },
+    {
+      "id": 27395217,
+      "subject": "A card for someone you love, in five small steps",
+      "name": "A card for someone you love, in five small steps",
+      "status": "draft",
+      "detail": "Created 2026-12-01",
+      "url": null
+    },
+    {
+      "id": 27395216,
+      "subject": "Build a paper tree and read seven colour words",
+      "name": "Build a paper tree and read seven colour words",
+      "status": "draft",
+      "detail": "Created 2026-12-01",
+      "url": null
+    },
+    {
+      "id": 27395215,
+      "subject": "This isn't a deer. So what is it?",
+      "name": "This isn't a deer. So what is it?",
+      "status": "draft",
+      "detail": "Created 2026-12-01",
+      "url": null
+    },
+    {
+      "id": 27395214,
+      "subject": "How many stars can your child find at home?",
+      "name": "How many stars can your child find at home?",
+      "status": "draft",
+      "detail": "Created 2026-12-01",
+      "url": null
+    },
+    {
+      "id": 27395213,
+      "subject": "What would your child put in Santa's sack?",
+      "name": "What would your child put in Santa's sack?",
+      "status": "draft",
+      "detail": "Created 2026-12-01",
+      "url": null
+    },
+    {
+      "id": 27395212,
+      "subject": "Can your child guess this Chinese food riddle?",
+      "name": "Can your child guess this Chinese food riddle?",
+      "status": "scheduled",
+      "detail": "Send at 2026-12-07",
+      "url": null
+    },
+    {
+      "id": 27395211,
+      "subject": "Day 6: Shapes for a little penguin",
+      "name": "Day 6: Shapes for a little penguin",
+      "status": "scheduled",
+      "detail": "Send at 2026-12-06",
+      "url": null
+    },
+    {
+      "id": 27395209,
+      "subject": "Day 5: Help the deer find a path",
+      "name": "Day 5: Help the deer find a path",
+      "status": "scheduled",
+      "detail": "Send at 2026-12-05",
+      "url": null
+    },
+    {
+      "id": 27395204,
+      "subject": "Day 1: Let your child choose a cookie",
+      "name": "Day 1: Let your child choose a cookie",
+      "status": "scheduled",
+      "detail": "Send at 2026-12-01",
+      "url": null
+    },
+    {
+      "id": 27349189,
+      "subject": "“When I grow up, I can run Le Le.”",
+      "name": "“When I grow up, I can run Le Le.”",
+      "status": "scheduled",
+      "detail": "Send at 2026-12-02",
       "url": null
     },
     {
@@ -1810,174 +1978,6 @@ window.LELE_KIT_DASHBOARD = {
       "name": "I was cooking dinner. They had picked up Chinese books.",
       "status": "scheduled",
       "detail": "Send at 2026-11-30",
-      "url": null
-    },
-    {
-      "id": 27317023,
-      "subject": "He was chewing books before he was reading them",
-      "name": "He was chewing books before he was reading them",
-      "status": "scheduled",
-      "detail": "Send at 2026-11-29",
-      "url": null
-    },
-    {
-      "id": 27312789,
-      "subject": "🎄 24 days of Christmas, 24 opportunities to learn Chinese!",
-      "name": "🎄 24 days of Christmas, 24 opportunities to learn Chinese!",
-      "status": "scheduled",
-      "detail": "Send at 2026-11-27",
-      "url": null
-    },
-    {
-      "id": 27211885,
-      "subject": "Read about a family, then match the actions",
-      "name": "Read about a family, then match the actions",
-      "status": "draft",
-      "detail": "Created 2026-11-22",
-      "url": null
-    },
-    {
-      "id": 27211781,
-      "subject": "Our Christmas countdown starts tomorrow",
-      "name": "Our Christmas countdown starts tomorrow",
-      "status": "draft",
-      "detail": "Created 2026-11-22",
-      "url": null
-    },
-    {
-      "id": 27211780,
-      "subject": "Let your child choose where the Chinese starts",
-      "name": "Let your child choose where the Chinese starts",
-      "status": "draft",
-      "detail": "Created 2026-11-22",
-      "url": null
-    },
-    {
-      "id": 27211778,
-      "subject": "Santa says, and a Christmas thank-you",
-      "name": "Santa says, and a Christmas thank-you",
-      "status": "draft",
-      "detail": "Created 2026-11-22",
-      "url": null
-    },
-    {
-      "id": 27211777,
-      "subject": "Four hats, your child’s designs",
-      "name": "Four hats, your child’s designs",
-      "status": "draft",
-      "detail": "Created 2026-11-22",
-      "url": null
-    },
-    {
-      "id": 27211776,
-      "subject": "Count the Christmas treats",
-      "name": "Count the Christmas treats",
-      "status": "draft",
-      "detail": "Created 2026-11-22",
-      "url": null
-    },
-    {
-      "id": 27211775,
-      "subject": "Read the juice book, then match the colours",
-      "name": "Read the juice book, then match the colours",
-      "status": "draft",
-      "detail": "Created 2026-11-22",
-      "url": null
-    },
-    {
-      "id": 27211774,
-      "subject": "A light hunt around your home",
-      "name": "A light hunt around your home",
-      "status": "draft",
-      "detail": "Created 2026-11-22",
-      "url": null
-    },
-    {
-      "id": 27211773,
-      "subject": "Help the gingerbread person reach the party",
-      "name": "Help the gingerbread person reach the party",
-      "status": "draft",
-      "detail": "Created 2026-11-22",
-      "url": null
-    },
-    {
-      "id": 27211771,
-      "subject": "Who does this smile belong to?",
-      "name": "Who does this smile belong to?",
-      "status": "draft",
-      "detail": "Created 2026-11-22",
-      "url": null
-    },
-    {
-      "id": 27211770,
-      "subject": "Count the bells, one colour at a time",
-      "name": "Count the bells, one colour at a time",
-      "status": "draft",
-      "detail": "Created 2026-11-22",
-      "url": null
-    },
-    {
-      "id": 27211769,
-      "subject": "Make a stocking for your tree",
-      "name": "Make a stocking for your tree",
-      "status": "draft",
-      "detail": "Created 2026-11-22",
-      "url": null
-    },
-    {
-      "id": 27211768,
-      "subject": "Cake ingredients, without turning on the oven",
-      "name": "Cake ingredients, without turning on the oven",
-      "status": "draft",
-      "detail": "Created 2026-11-22",
-      "url": null
-    },
-    {
-      "id": 27211766,
-      "subject": "A bow or a butterfly?",
-      "name": "A bow or a butterfly?",
-      "status": "draft",
-      "detail": "Created 2026-11-22",
-      "url": null
-    },
-    {
-      "id": 27211765,
-      "subject": "Day 12: Make a card for someone you love",
-      "name": "Day 12: Make a card for someone you love",
-      "status": "draft",
-      "detail": "Created 2026-11-22",
-      "url": null
-    },
-    {
-      "id": 27211764,
-      "subject": "Day 11: A paper tree that stands up",
-      "name": "Day 11: A paper tree that stands up",
-      "status": "draft",
-      "detail": "Created 2026-11-22",
-      "url": null
-    },
-    {
-      "id": 27211763,
-      "subject": "Day 10: What if this isn’t a deer?",
-      "name": "Day 10: What if this isn’t a deer?",
-      "status": "draft",
-      "detail": "Created 2026-11-22",
-      "url": null
-    },
-    {
-      "id": 27211762,
-      "subject": "Day 9: Find the stars around your home",
-      "name": "Day 9: Find the stars around your home",
-      "status": "draft",
-      "detail": "Created 2026-11-22",
-      "url": null
-    },
-    {
-      "id": 27211761,
-      "subject": "Day 8: Draw a wish inside Santa’s bag",
-      "name": "Day 8: Draw a wish inside Santa’s bag",
-      "status": "draft",
-      "detail": "Created 2026-11-22",
       "url": null
     }
   ],
