@@ -1,23 +1,23 @@
 window.LELE_YOUTUBE_DASHBOARD = {
-  "generatedAt": "2026-11-30 04:57",
+  "generatedAt": "2026-12-07 05:01",
   "sourceWorkbook": "YouTube_Comment_Insights_latest.xlsx",
   "dashboard": {
     "metrics": {
       "Videos analyzed": 100,
-      "Channel subscribers": 169,
-      "Comments fetched": 17,
-      "Public views total": 31803,
-      "Public likes total": 143,
-      "Public comments total": 17,
+      "Channel subscribers": 175,
+      "Comments fetched": 14,
+      "Public views total": 31828,
+      "Public likes total": 142,
+      "Public comments total": 14,
       "Videos with comments": 11,
-      "Shorts count": 39,
-      "Long-form count": 61
+      "Shorts count": 33,
+      "Long-form count": 67
     },
     "topVideos": [
       {
         "rank": 1,
         "title": "Le Le Chinese Song Sing-Along Read-Aloud｜Where's Mama? 和樂樂一起唱讀｜媽媽媽媽在哪裡?",
-        "views": 11888,
+        "views": 11996,
         "likes": 29,
         "comments": 1,
         "url": "https://www.youtube.com/watch?v=uIh_eS18B1g"
@@ -25,45 +25,53 @@ window.LELE_YOUTUBE_DASHBOARD = {
       {
         "rank": 2,
         "title": "Let them read the SAME book over and over again!",
-        "views": 1986,
-        "likes": 14,
+        "views": 1992,
+        "likes": 15,
         "comments": 0,
         "url": "https://www.youtube.com/watch?v=Vv-4PVo8co8"
       },
       {
         "rank": 3,
         "title": "Le Le Chinese Song Sing-Along Read-Aloud｜Dragon Boat Song 和樂樂一起唱讀｜端午兒歌",
-        "views": 1958,
+        "views": 1962,
         "likes": 5,
         "comments": 1,
         "url": "https://www.youtube.com/watch?v=YWZkP3iOrDo"
       },
       {
         "rank": 4,
-        "title": "我的母語是什麼 #shorts",
-        "views": 1122,
-        "likes": 8,
-        "comments": 5,
-        "url": "https://www.youtube.com/watch?v=COr7Y8WQolA"
-      },
-      {
-        "rank": 5,
         "title": "FREE interactive Chinese Advent Calenda",
-        "views": 1026,
+        "views": 1039,
         "likes": 5,
         "comments": 0,
         "url": "https://www.youtube.com/watch?v=YjHwL1wIMRw"
       },
       {
-        "rank": 6,
-        "title": "真正重要的不是字數而是他能不能讀懂故事 #shorts",
-        "views": 983,
-        "likes": 5,
+        "rank": 5,
+        "title": "25 days of bringing Chinese into your everyday life.  聖誕倒數 Day 1：餅乾",
+        "views": 1002,
+        "likes": 2,
         "comments": 0,
-        "url": "https://www.youtube.com/watch?v=0kqFdl85Ovw"
+        "url": "https://www.youtube.com/watch?v=VPDOww_dTLw"
+      },
+      {
+        "rank": 6,
+        "title": "turn this Christmas to beautiful Chinese experience!",
+        "views": 1000,
+        "likes": 6,
+        "comments": 0,
+        "url": "https://www.youtube.com/watch?v=UkhZIflnEsM"
       },
       {
         "rank": 7,
+        "title": "Day 3: 雪 Snow ☃️",
+        "views": 862,
+        "likes": 4,
+        "comments": 0,
+        "url": "https://www.youtube.com/watch?v=IuCUDt6E8sU"
+      },
+      {
+        "rank": 8,
         "title": "孩子學母語，同時也在守護他們的心理健康✨ #shorts",
         "views": 837,
         "likes": 5,
@@ -71,55 +79,179 @@ window.LELE_YOUTUBE_DASHBOARD = {
         "url": "https://www.youtube.com/watch?v=7ra5Zka3C2Y"
       },
       {
-        "rank": 8,
-        "title": "turn this Christmas to beautiful Chinese experience!",
-        "views": 833,
-        "likes": 4,
-        "comments": 0,
-        "url": "https://www.youtube.com/watch?v=UkhZIflnEsM"
-      },
-      {
         "rank": 9,
-        "title": "Raising Independent Readers",
-        "views": 775,
-        "likes": 1,
+        "title": "Day 4: 蠟燭 Candles 🕯️",
+        "views": 782,
+        "likes": 2,
         "comments": 0,
-        "url": "https://www.youtube.com/watch?v=mWakbspg6mg"
+        "url": "https://www.youtube.com/watch?v=BmoWPvetuWE"
       },
       {
         "rank": 10,
-        "title": "It’s not that kids *can’t* speak Chinese—",
-        "views": 703,
-        "likes": 3,
+        "title": "Raising Independent Readers",
+        "views": 776,
+        "likes": 1,
         "comments": 0,
-        "url": "https://www.youtube.com/watch?v=v-UeHLv5PPE"
+        "url": "https://www.youtube.com/watch?v=mWakbspg6mg"
       }
     ],
     "formats": [
       {
         "format": "Shorts",
-        "count": 39,
-        "views": 6948,
-        "avgViews": 178.2
+        "count": 33,
+        "views": 4041,
+        "avgViews": 122.5
       },
       {
         "format": "Long-form",
-        "count": 61,
-        "views": 24855,
-        "avgViews": 407.5
+        "count": 67,
+        "views": 27787,
+        "avgViews": 414.7
       }
     ]
   },
   "videos": [
     {
+      "Video ID": "BTMbOdlvFEc",
+      "Title": "Day 7: 食物 Food",
+      "Published": "12/07/2026",
+      "URL": "https://www.youtube.com/watch?v=BTMbOdlvFEc",
+      "Views": 2,
+      "Likes": 0,
+      "Comments": 0,
+      "Engagement Rate": 0,
+      "Shorts": "No"
+    },
+    {
+      "Video ID": "6AtuoNw6v5k",
+      "Title": "🚪 Open a little door each day.",
+      "Published": "12/06/2026",
+      "URL": "https://www.youtube.com/watch?v=6AtuoNw6v5k",
+      "Views": 48,
+      "Likes": 0,
+      "Comments": 0,
+      "Engagement Rate": 0,
+      "Shorts": "No"
+    },
+    {
+      "Video ID": "LcvVQAaDQz0",
+      "Title": "Day 6 of our Christmas Countdown: a penguin built from shapes.",
+      "Published": "12/06/2026",
+      "URL": "https://www.youtube.com/watch?v=LcvVQAaDQz0",
+      "Views": 68,
+      "Likes": 0,
+      "Comments": 0,
+      "Engagement Rate": 0,
+      "Shorts": "No"
+    },
+    {
+      "Video ID": "AZWLbtHldxY",
+      "Title": "Open a little door together, try a Chinese activity,",
+      "Published": "12/05/2026",
+      "URL": "https://www.youtube.com/watch?v=AZWLbtHldxY",
+      "Views": 378,
+      "Likes": 1,
+      "Comments": 0,
+      "Engagement Rate": 0.0026,
+      "Shorts": "No"
+    },
+    {
+      "Video ID": "yHVVrEhfP9o",
+      "Title": "Day 5: 拐杖糖 Candy Cane",
+      "Published": "12/05/2026",
+      "URL": "https://www.youtube.com/watch?v=yHVVrEhfP9o",
+      "Views": 36,
+      "Likes": 1,
+      "Comments": 0,
+      "Engagement Rate": 0.0278,
+      "Shorts": "No"
+    },
+    {
+      "Video ID": "BmoWPvetuWE",
+      "Title": "Day 4: 蠟燭 Candles 🕯️",
+      "Published": "12/05/2026",
+      "URL": "https://www.youtube.com/watch?v=BmoWPvetuWE",
+      "Views": 782,
+      "Likes": 2,
+      "Comments": 0,
+      "Engagement Rate": 0.0026,
+      "Shorts": "No"
+    },
+    {
+      "Video ID": "IuCUDt6E8sU",
+      "Title": "Day 3: 雪 Snow ☃️",
+      "Published": "12/05/2026",
+      "URL": "https://www.youtube.com/watch?v=IuCUDt6E8sU",
+      "Views": 862,
+      "Likes": 4,
+      "Comments": 0,
+      "Engagement Rate": 0.0046,
+      "Shorts": "No"
+    },
+    {
+      "Video ID": "djQU1lnQqgU",
+      "Title": "Day 2: 糖 Candy 🍬",
+      "Published": "12/05/2026",
+      "URL": "https://www.youtube.com/watch?v=djQU1lnQqgU",
+      "Views": 68,
+      "Likes": 0,
+      "Comments": 0,
+      "Engagement Rate": 0,
+      "Shorts": "No"
+    },
+    {
+      "Video ID": "itmgbbxhnOU",
+      "Title": "25 days of bringing Chinese into your everyday life.  聖誕倒數 Day 1：餅乾",
+      "Published": "12/05/2026",
+      "URL": "https://www.youtube.com/watch?v=itmgbbxhnOU",
+      "Views": 34,
+      "Likes": 0,
+      "Comments": 0,
+      "Engagement Rate": 0,
+      "Shorts": "No"
+    },
+    {
+      "Video ID": "VPDOww_dTLw",
+      "Title": "25 days of bringing Chinese into your everyday life.  聖誕倒數 Day 1：餅乾",
+      "Published": "12/05/2026",
+      "URL": "https://www.youtube.com/watch?v=VPDOww_dTLw",
+      "Views": 1002,
+      "Likes": 2,
+      "Comments": 0,
+      "Engagement Rate": 0.002,
+      "Shorts": "No"
+    },
+    {
+      "Video ID": "upGNKiY1_Lo",
+      "Title": "Let them explore.",
+      "Published": "12/05/2026",
+      "URL": "https://www.youtube.com/watch?v=upGNKiY1_Lo",
+      "Views": 289,
+      "Likes": 4,
+      "Comments": 2,
+      "Engagement Rate": 0.0208,
+      "Shorts": "No"
+    },
+    {
+      "Video ID": "BFYuzOic5NY",
+      "Title": "turn this Christmas to beautiful Chinese experience!",
+      "Published": "11/30/2026",
+      "URL": "https://www.youtube.com/watch?v=BFYuzOic5NY",
+      "Views": 5,
+      "Likes": 0,
+      "Comments": 0,
+      "Engagement Rate": 0,
+      "Shorts": "No"
+    },
+    {
       "Video ID": "UkhZIflnEsM",
       "Title": "turn this Christmas to beautiful Chinese experience!",
       "Published": "11/29/2026",
       "URL": "https://www.youtube.com/watch?v=UkhZIflnEsM",
-      "Views": 833,
-      "Likes": 4,
+      "Views": 1000,
+      "Likes": 6,
       "Comments": 0,
-      "Engagement Rate": 0.0048,
+      "Engagement Rate": 0.006,
       "Shorts": "No"
     },
     {
@@ -127,10 +259,10 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "A language they enjoy,",
       "Published": "11/28/2026",
       "URL": "https://www.youtube.com/watch?v=thqWqNRfpk0",
-      "Views": 75,
+      "Views": 76,
       "Likes": 2,
       "Comments": 0,
-      "Engagement Rate": 0.0267,
+      "Engagement Rate": 0.0263,
       "Shorts": "No"
     },
     {
@@ -138,10 +270,10 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "turn this Christmas to beautiful Chinese experience!",
       "Published": "11/27/2026",
       "URL": "https://www.youtube.com/watch?v=xxqUcCxbXMg",
-      "Views": 145,
+      "Views": 146,
       "Likes": 1,
       "Comments": 0,
-      "Engagement Rate": 0.0069,
+      "Engagement Rate": 0.0068,
       "Shorts": "No"
     },
     {
@@ -149,7 +281,7 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "learning to read Chinese doesn't have to be a struggle.",
       "Published": "11/27/2026",
       "URL": "https://www.youtube.com/watch?v=ERz89Kf3OAA",
-      "Views": 314,
+      "Views": 315,
       "Likes": 1,
       "Comments": 0,
       "Engagement Rate": 0.0032,
@@ -160,10 +292,10 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "Christmas Activities in Chinese for Kids | Inside the Le Le Activity Pack聖誕節也能玩中文｜樂樂聖誕活動包開箱與玩法介紹",
       "Published": "11/26/2026",
       "URL": "https://www.youtube.com/watch?v=Pqk6198r-Ek",
-      "Views": 16,
-      "Likes": 0,
+      "Views": 28,
+      "Likes": 1,
       "Comments": 1,
-      "Engagement Rate": 0.0625,
+      "Engagement Rate": 0.0714,
       "Shorts": "No"
     },
     {
@@ -182,7 +314,7 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "Raising Independent Readers",
       "Published": "11/25/2026",
       "URL": "https://www.youtube.com/watch?v=mWakbspg6mg",
-      "Views": 775,
+      "Views": 776,
       "Likes": 1,
       "Comments": 0,
       "Engagement Rate": 0.0013,
@@ -193,10 +325,10 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "FREE interactive Chinese Advent Calenda",
       "Published": "11/24/2026",
       "URL": "https://www.youtube.com/watch?v=YjHwL1wIMRw",
-      "Views": 1026,
+      "Views": 1039,
       "Likes": 5,
       "Comments": 0,
-      "Engagement Rate": 0.0049,
+      "Engagement Rate": 0.0048,
       "Shorts": "No"
     },
     {
@@ -204,10 +336,10 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "Let them read the SAME book over and over again!",
       "Published": "11/24/2026",
       "URL": "https://www.youtube.com/watch?v=Vv-4PVo8co8",
-      "Views": 1986,
-      "Likes": 14,
+      "Views": 1992,
+      "Likes": 15,
       "Comments": 0,
-      "Engagement Rate": 0.007,
+      "Engagement Rate": 0.0075,
       "Shorts": "No"
     },
     {
@@ -248,15 +380,15 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "Le Le Chinese Song Sing-Along Read-Aloud｜Christmas Song 和樂樂一起唱讀｜聖誕節繞口令",
       "Published": "11/17/2026",
       "URL": "https://www.youtube.com/watch?v=mfEa7eMxNeg",
-      "Views": 42,
+      "Views": 73,
       "Likes": 1,
       "Comments": 1,
-      "Engagement Rate": 0.0476,
+      "Engagement Rate": 0.0274,
       "Shorts": "No"
     },
     {
       "Video ID": "BCHUwk9StlU",
-      "Title": "Untitled",
+      "Title": "We focus on listening, reading,",
       "Published": "11/10/2026",
       "URL": "https://www.youtube.com/watch?v=BCHUwk9StlU",
       "Views": 14,
@@ -369,7 +501,7 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "Knock, knock — who's there? A Chinese Halloween song!",
       "Published": "10/16/2026",
       "URL": "https://www.youtube.com/watch?v=1mMBaqpjPNY",
-      "Views": 35,
+      "Views": 36,
       "Likes": 0,
       "Comments": 0,
       "Engagement Rate": 0,
@@ -380,10 +512,10 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "Le Le Chinese Song Sing-Along Read-Aloud｜Halloween Song 和樂樂一起唱讀｜萬聖節兒歌",
       "Published": "10/15/2026",
       "URL": "https://www.youtube.com/watch?v=tPNcyezeXcA",
-      "Views": 183,
+      "Views": 193,
       "Likes": 3,
       "Comments": 1,
-      "Engagement Rate": 0.0219,
+      "Engagement Rate": 0.0207,
       "Shorts": "No"
     },
     {
@@ -402,7 +534,7 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "母語，是連結父母與孩子內心的一道橋 #shorts",
       "Published": "09/26/2026",
       "URL": "https://www.youtube.com/watch?v=K3pXeyGz6TY",
-      "Views": 356,
+      "Views": 357,
       "Likes": 0,
       "Comments": 0,
       "Engagement Rate": 0,
@@ -413,10 +545,10 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "Mid-Autumn Festival Song 🌕🥮 | 中秋兒歌（Full Song ⬆️ Above）",
       "Published": "09/19/2026",
       "URL": "https://www.youtube.com/watch?v=tbs3ONjU0qc",
-      "Views": 223,
+      "Views": 225,
       "Likes": 1,
       "Comments": 0,
-      "Engagement Rate": 0.0045,
+      "Engagement Rate": 0.0044,
       "Shorts": "No"
     },
     {
@@ -424,7 +556,7 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "從小開始培養閱讀習慣, 養成孩子學習的內趨力 #shorts",
       "Published": "09/18/2026",
       "URL": "https://www.youtube.com/watch?v=fWpydMnWUfg",
-      "Views": 8,
+      "Views": 9,
       "Likes": 0,
       "Comments": 0,
       "Engagement Rate": 0,
@@ -435,10 +567,10 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "Le Le Chinese Song Sing-Along Read-Aloud｜Mid Autumn Festival Song 和樂樂一起唱讀｜中秋兒歌",
       "Published": "09/15/2026",
       "URL": "https://www.youtube.com/watch?v=Kro2PP3NBrA",
-      "Views": 388,
+      "Views": 393,
       "Likes": 6,
       "Comments": 3,
-      "Engagement Rate": 0.0232,
+      "Engagement Rate": 0.0229,
       "Shorts": "No"
     },
     {
@@ -468,7 +600,7 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "063｜【樂樂 Talk】樂親子讀書會——為什麼孩子需要會說中文的朋友，家長需要同路人｜S3E23",
       "Published": "09/08/2026",
       "URL": "https://www.youtube.com/watch?v=CwNKe7e569g",
-      "Views": 31,
+      "Views": 32,
       "Likes": 0,
       "Comments": 0,
       "Engagement Rate": 0,
@@ -501,7 +633,7 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "061｜【樂樂 Talk】如何讓不說中文的孩子開口說中文——先幫自己洗腦，再創造生存需求｜S3E22",
       "Published": "08/25/2026",
       "URL": "https://www.youtube.com/watch?v=2gbNN4f_svs",
-      "Views": 230,
+      "Views": 233,
       "Likes": 0,
       "Comments": 0,
       "Engagement Rate": 0,
@@ -556,7 +688,7 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "Le Le Chinese Song Sing-Along Read-Aloud｜ Learn Colours in Chinese 和樂樂一起唱讀｜五顏六色",
       "Published": "08/07/2026",
       "URL": "https://www.youtube.com/watch?v=goe-UOeBrOU",
-      "Views": 459,
+      "Views": 463,
       "Likes": 2,
       "Comments": 1,
       "Engagement Rate": 0.0065,
@@ -578,7 +710,7 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "057｜【樂樂 Talk】孩子有自我修正的能力——大量聽讀如何讓洋腔洋調悄悄消失｜S3E20",
       "Published": "07/28/2026",
       "URL": "https://www.youtube.com/watch?v=tBhdEUDbAmw",
-      "Views": 76,
+      "Views": 78,
       "Likes": 0,
       "Comments": 0,
       "Engagement Rate": 0,
@@ -655,7 +787,7 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "053｜【樂樂 Talk】如果你用繪本標準看樂樂，這一集可能會顛覆你——圖文設計背後的學習科學｜S3E18",
       "Published": "06/30/2026",
       "URL": "https://www.youtube.com/watch?v=Kp9M8t54t0M",
-      "Views": 23,
+      "Views": 24,
       "Likes": 0,
       "Comments": 0,
       "Engagement Rate": 0,
@@ -677,7 +809,7 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "Le Le Chinese Song Sing-Along Read-Aloud｜Where's Mama? 和樂樂一起唱讀｜媽媽媽媽在哪裡?",
       "Published": "06/26/2026",
       "URL": "https://www.youtube.com/watch?v=uIh_eS18B1g",
-      "Views": 11888,
+      "Views": 11996,
       "Likes": 29,
       "Comments": 1,
       "Engagement Rate": 0.0025,
@@ -699,7 +831,7 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "樂樂書裡(紅59_媽媽)的故事連結家長與孩子的溫馨回憶 #shorts",
       "Published": "06/20/2026",
       "URL": "https://www.youtube.com/watch?v=Mi5VfA4LjIA",
-      "Views": 19,
+      "Views": 21,
       "Likes": 0,
       "Comments": 0,
       "Engagement Rate": 0,
@@ -710,7 +842,7 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "Le Le Chinese Song Sing-Along Read-Aloud｜Dragon Boat Song 和樂樂一起唱讀｜端午兒歌",
       "Published": "06/19/2026",
       "URL": "https://www.youtube.com/watch?v=YWZkP3iOrDo",
-      "Views": 1958,
+      "Views": 1962,
       "Likes": 5,
       "Comments": 1,
       "Engagement Rate": 0.0031,
@@ -721,10 +853,10 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "Le Le Chinese Song Sing-Along Read-Aloud｜Where Are Daddy's Things? 和樂樂一起唱讀｜爸爸的東西在哪裡?",
       "Published": "06/19/2026",
       "URL": "https://www.youtube.com/watch?v=R5yyhHk-J0s",
-      "Views": 129,
+      "Views": 135,
       "Likes": 0,
       "Comments": 1,
-      "Engagement Rate": 0.0078,
+      "Engagement Rate": 0.0074,
       "Shorts": "No"
     },
     {
@@ -853,7 +985,7 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "045｜【樂樂 Talk】每天10分鐘，夠嗎？——從跳繩實驗到三歲半突然自己讀完一本書｜S3E13",
       "Published": "05/05/2026",
       "URL": "https://www.youtube.com/watch?v=rIAHgQuHq2Q",
-      "Views": 15,
+      "Views": 16,
       "Likes": 0,
       "Comments": 0,
       "Engagement Rate": 0,
@@ -919,10 +1051,10 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "042｜【樂樂 Talk】比較，會讓你忘記為什麼出發——寫給每個走得很累的海外家長｜S4E02",
       "Published": "04/14/2026",
       "URL": "https://www.youtube.com/watch?v=6kQxIMwsbKU",
-      "Views": 43,
+      "Views": 44,
       "Likes": 1,
       "Comments": 0,
-      "Engagement Rate": 0.0233,
+      "Engagement Rate": 0.0227,
       "Shorts": "No"
     },
     {
@@ -963,10 +1095,10 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "040｜【樂樂 Talk】孩子聽得懂中文卻不說？比起教導，他們更需要的是「安全感」",
       "Published": "03/31/2026",
       "URL": "https://www.youtube.com/watch?v=QhEIUvMJso8",
-      "Views": 24,
+      "Views": 25,
       "Likes": 1,
       "Comments": 0,
-      "Engagement Rate": 0.0417,
+      "Engagement Rate": 0.04,
       "Shorts": "No"
     },
     {
@@ -1007,7 +1139,7 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Title": "📖 閱讀識字不一樣，孩子自己感興趣、自己想重複看的故事 #shorts",
       "Published": "03/07/2026",
       "URL": "https://www.youtube.com/watch?v=RRiEw9GirF8",
-      "Views": 94,
+      "Views": 95,
       "Likes": 0,
       "Comments": 0,
       "Engagement Rate": 0,
@@ -1078,141 +1210,35 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Comments": 0,
       "Engagement Rate": 0,
       "Shorts": "No"
-    },
-    {
-      "Video ID": "4KwbOuflvnM",
-      "Title": "無壓力無目的只因為喜歡  #shorts",
-      "Published": "02/14/2026",
-      "URL": "https://www.youtube.com/watch?v=4KwbOuflvnM",
-      "Views": 218,
-      "Likes": 2,
-      "Comments": 0,
-      "Engagement Rate": 0.0092,
-      "Shorts": "Yes"
-    },
-    {
-      "Video ID": "YOQ_YMDduG4",
-      "Title": "語言不是命令而是互動 #shorts",
-      "Published": "02/12/2026",
-      "URL": "https://www.youtube.com/watch?v=YOQ_YMDduG4",
-      "Views": 280,
-      "Likes": 1,
-      "Comments": 0,
-      "Engagement Rate": 0.0036,
-      "Shorts": "Yes"
-    },
-    {
-      "Video ID": "COr7Y8WQolA",
-      "Title": "我的母語是什麼 #shorts",
-      "Published": "02/07/2026",
-      "URL": "https://www.youtube.com/watch?v=COr7Y8WQolA",
-      "Views": 1122,
-      "Likes": 8,
-      "Comments": 5,
-      "Engagement Rate": 0.0116,
-      "Shorts": "Yes"
-    },
-    {
-      "Video ID": "v-UeHLv5PPE",
-      "Title": "It’s not that kids *can’t* speak Chinese—",
-      "Published": "02/05/2026",
-      "URL": "https://www.youtube.com/watch?v=v-UeHLv5PPE",
-      "Views": 703,
-      "Likes": 3,
-      "Comments": 0,
-      "Engagement Rate": 0.0043,
-      "Shorts": "No"
-    },
-    {
-      "Video ID": "0kqFdl85Ovw",
-      "Title": "真正重要的不是字數而是他能不能讀懂故事 #shorts",
-      "Published": "01/31/2026",
-      "URL": "https://www.youtube.com/watch?v=0kqFdl85Ovw",
-      "Views": 983,
-      "Likes": 5,
-      "Comments": 0,
-      "Engagement Rate": 0.0051,
-      "Shorts": "Yes"
-    },
-    {
-      "Video ID": "5JMh-u137xw",
-      "Title": "Kids DON'T learn characters before they can read.",
-      "Published": "01/29/2026",
-      "URL": "https://www.youtube.com/watch?v=5JMh-u137xw",
-      "Views": 72,
-      "Likes": 0,
-      "Comments": 0,
-      "Engagement Rate": 0,
-      "Shorts": "No"
-    },
-    {
-      "Video ID": "uXXsvJp9qVY",
-      "Title": "中文不是一夕之功而是每天一點一滴的累積 #shorts",
-      "Published": "01/24/2026",
-      "URL": "https://www.youtube.com/watch?v=uXXsvJp9qVY",
-      "Views": 181,
-      "Likes": 0,
-      "Comments": 0,
-      "Engagement Rate": 0,
-      "Shorts": "Yes"
-    },
-    {
-      "Video ID": "Oi1GS6VapWE",
-      "Title": "Iris別糾結孩子有沒有指讀讀對聲音有時候他眼睛已經懂了只是嘴巴還跟不上 #shorts",
-      "Published": "01/17/2026",
-      "URL": "https://www.youtube.com/watch?v=Oi1GS6VapWE",
-      "Views": 128,
-      "Likes": 0,
-      "Comments": 0,
-      "Engagement Rate": 0,
-      "Shorts": "Yes"
-    },
-    {
-      "Video ID": "tEPnXhdLNJE",
-      "Title": "Respecting their pace isn’t giving up",
-      "Published": "01/15/2026",
-      "URL": "https://www.youtube.com/watch?v=tEPnXhdLNJE",
-      "Views": 105,
-      "Likes": 0,
-      "Comments": 0,
-      "Engagement Rate": 0,
-      "Shorts": "No"
-    },
-    {
-      "Video ID": "Xb8wSpTmcOU",
-      "Title": "提供孩子學習環境, 給孩子成長的空間",
-      "Published": "01/12/2026",
-      "URL": "https://www.youtube.com/watch?v=Xb8wSpTmcOU",
-      "Views": 81,
-      "Likes": 0,
-      "Comments": 0,
-      "Engagement Rate": 0,
-      "Shorts": "No"
-    },
-    {
-      "Video ID": "fMv8LZmuG8Y",
-      "Title": "樂樂書的編排有很多細節能讓孩子一讀再讀, 每次都有新發現",
-      "Published": "01/12/2026",
-      "URL": "https://www.youtube.com/watch?v=fMv8LZmuG8Y",
-      "Views": 12,
-      "Likes": 0,
-      "Comments": 0,
-      "Engagement Rate": 0,
-      "Shorts": "No"
-    },
-    {
-      "Video ID": "FEVbfZa_8bo",
-      "Title": "母語是連結父母與孩子內心的一道橋",
-      "Published": "01/12/2026",
-      "URL": "https://www.youtube.com/watch?v=FEVbfZa_8bo",
-      "Views": 52,
-      "Likes": 0,
-      "Comments": 0,
-      "Engagement Rate": 0,
-      "Shorts": "No"
     }
   ],
   "comments": [
+    {
+      "Video ID": "upGNKiY1_Lo",
+      "Video Title": "Let them explore.",
+      "Video URL": "https://www.youtube.com/watch?v=upGNKiY1_Lo",
+      "Author": "@NOz1281",
+      "Published": "12/05/2026",
+      "Likes": 0,
+      "Comment": "在哪里买？ 谢谢啊",
+      "Reply": "No",
+      "Category": "其他",
+      "Theme Tags": "未分類",
+      "Response Guidance": "可簡短感謝，觀察是否能延伸成下一支內容題材。"
+    },
+    {
+      "Video ID": "upGNKiY1_Lo",
+      "Video Title": "Let them explore.",
+      "Video URL": "https://www.youtube.com/watch?v=upGNKiY1_Lo",
+      "Author": "@lelechinese",
+      "Published": "12/05/2026",
+      "Likes": 0,
+      "Comment": "這裡可以買 http://www.lelechinese.com",
+      "Reply": "Yes",
+      "Category": "其他",
+      "Theme Tags": "未分類",
+      "Response Guidance": "可簡短感謝，觀察是否能延伸成下一支內容題材。"
+    },
     {
       "Video ID": "Pqk6198r-Ek",
       "Video Title": "Christmas Activities in Chinese for Kids | Inside the Le Le Activity Pack聖誕節也能玩中文｜樂樂聖誕活動包開箱與玩法介紹",
@@ -1368,78 +1394,9 @@ window.LELE_YOUTUBE_DASHBOARD = {
       "Category": "其他",
       "Theme Tags": "未分類",
       "Response Guidance": "可簡短感謝，觀察是否能延伸成下一支內容題材。"
-    },
-    {
-      "Video ID": "COr7Y8WQolA",
-      "Video Title": "我的母語是什麼 #shorts",
-      "Video URL": "https://www.youtube.com/watch?v=COr7Y8WQolA",
-      "Author": "@fet092",
-      "Published": "02/08/2026",
-      "Likes": 1,
-      "Comment": "台語就是眾多華語中的一支。",
-      "Reply": "No",
-      "Category": "家庭語言",
-      "Theme Tags": "家庭語言",
-      "Response Guidance": "可回覆：肯定每個家庭的語言選擇，邀請分享家中使用語言的故事。"
-    },
-    {
-      "Video ID": "COr7Y8WQolA",
-      "Video Title": "我的母語是什麼 #shorts",
-      "Video URL": "https://www.youtube.com/watch?v=COr7Y8WQolA",
-      "Author": "@peter90004",
-      "Published": "02/08/2026",
-      "Likes": 1,
-      "Comment": "蔣介石的母語是浙江寧波語，也不是北京話，國語就是要讓大家好溝通而已",
-      "Reply": "No",
-      "Category": "家庭語言",
-      "Theme Tags": "家庭語言",
-      "Response Guidance": "可回覆：肯定每個家庭的語言選擇，邀請分享家中使用語言的故事。"
-    },
-    {
-      "Video ID": "COr7Y8WQolA",
-      "Video Title": "我的母語是什麼 #shorts",
-      "Video URL": "https://www.youtube.com/watch?v=COr7Y8WQolA",
-      "Author": "@frankzheng5494",
-      "Published": "02/07/2026",
-      "Likes": 1,
-      "Comment": "原來就是說閩南語方言啦！",
-      "Reply": "No",
-      "Category": "家庭語言",
-      "Theme Tags": "家庭語言",
-      "Response Guidance": "可回覆：肯定每個家庭的語言選擇，邀請分享家中使用語言的故事。"
-    },
-    {
-      "Video ID": "COr7Y8WQolA",
-      "Video Title": "我的母語是什麼 #shorts",
-      "Video URL": "https://www.youtube.com/watch?v=COr7Y8WQolA",
-      "Author": "@arielcc5397",
-      "Published": "02/07/2026",
-      "Likes": 1,
-      "Comment": "笑屎。。。往上一代去追尋？？所以追到了什麼啦？？？？？",
-      "Reply": "No",
-      "Category": "其他",
-      "Theme Tags": "未分類",
-      "Response Guidance": "可簡短感謝，觀察是否能延伸成下一支內容題材。"
-    },
-    {
-      "Video ID": "COr7Y8WQolA",
-      "Video Title": "我的母語是什麼 #shorts",
-      "Video URL": "https://www.youtube.com/watch?v=COr7Y8WQolA",
-      "Author": "@kcma-k9l",
-      "Published": "02/07/2026",
-      "Likes": 0,
-      "Comment": "台独",
-      "Reply": "No",
-      "Category": "政治/爭議",
-      "Theme Tags": "未分類",
-      "Response Guidance": "低衝突回覆：感謝分享，拉回家庭語言與親子連結，不辯政治立場。"
     }
   ],
-  "themes": {
-    "Theme": "家庭語言",
-    "Comment Count": 3,
-    "Method": "從留言文字關鍵詞自動標記"
-  },
+  "themes": null,
   "actionIdeas": [
     {
       "Type": "下一支 Shorts 題目",
